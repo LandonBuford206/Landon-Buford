@@ -40,6 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: { card: 'summary_large_image' },
   robots: { index: true, follow: true },
+  // Google Search Console ownership (URL-prefix property). Must stay in the
+  // homepage <head> for verification to persist.
+  verification: { google: '-SAa6lIQqHAov5DrqakJU7kL5dboQO6XwQxe_MYZubo' },
   ...(ADSENSE_CLIENT ? { other: { 'google-adsense-account': ADSENSE_CLIENT } } : {}),
   alternates: {
     canonical: SITE_URL,
